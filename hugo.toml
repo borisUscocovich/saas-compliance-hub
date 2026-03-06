@@ -1,0 +1,45 @@
+baseURL = "https://saas-compliance-hub.netlify.app"
+languageCode = "en-us"
+title = "SaaS Compliance Hub"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+
+[params]
+  env = "production"
+  description = "SOC2, GDPR, and compliance automation guides for enterprise SaaS teams."
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowToc = true
+  defaultTheme = "auto"
+
+  [params.homeInfoParams]
+    Title = "SaaS Compliance Hub"
+    Content = "SOC2, GDPR, and compliance automation guides for enterprise SaaS teams."
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Guides"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 2
